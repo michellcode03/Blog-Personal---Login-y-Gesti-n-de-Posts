@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="../styles/login.css">
+        <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet"/>
+</head>
+<body>
+
+   <div class="container">
+        <div class="contenido_form">
+            <form action="#"  class="sign_in">
+                <h2>Inicio de Sesión</h2>
+                <p>Accede a la aplicación</p>
+
+                <div class="correo">
+                    <label for="login-email">Correo</label>
+                    <i class="ri-mail-fill"></i>
+                    <input type="email" name="email" id="login_email" placeholder="Introduce tu correo" required>
+                </div>
+
+                <div class="contrase">
+                    <label for="login-pass">Contraseña</label>
+                    <i class="ri-lock-line"></i>
+                    <input type="password" name="password" id="login_pass" placeholder="Introduce tu contraseña" required>
+                </div>
+
+                <button type="submit" class="enviar">Entrar</button>
+            </form>
+        </div>
+
+        <div class="contenido_form">
+            <form action="#"  class="sign_up">
+                  <h2>Registro</h2>
+                <p>Regístrate en la aplicación</p>
+
+                <div class="nombre">
+                    <label for="reg-name">Nombre</label>
+                    <i class="ri-user-3-line"></i>
+                    <input type="text" name="name" id="reg_name" placeholder="Introduce tu nombre" required>
+                </div>
+
+                <div class="correo_registro">
+                    <label for="reg-email">Correo</label>
+                    <i class="ri-mail-fill"></i>
+                    <input type="email" name="email" id="reg_email" placeholder="Introduce tu correo" required>
+                </div>
+
+                <div class="registro_contra">
+                    <label for="reg-pass">Contraseña</label>
+                    <i class="ri-lock-line"></i>
+                    <input type="password" name="password" id="reg_pass" placeholder="Crea tu contraseña" required>
+                </div>
+
+                <button type="submit" class="enviar ">Registrarse</button>
+            </form>
+        </div>
+
+    <div class="contenido_full">
+        <div class="contenido_login welcom">
+            <h1>Bienvenido </h1>
+            <p>Lorem ipsum dolor sit amet consectetur </p>
+            <button class="cambio_registro " >Registrarse</button>
+        </div>
+        <div class="contenido_registro welcom">
+            <h1>Bienvenido </h1>
+            <p>Lorem ipsum dolor sit amet consectetur</p>
+            <button class="cambio_login" id="cambio1">Iniciar</button>
+        </div>
+    </div>
+    
+    </div>
+    
+<!-- Firebase App -->
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<!-- Firestore -->
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+
+    <script src="../app/app.js"></script>
+    <script src="../app/login.js"></script>
+</body>
+</html>
